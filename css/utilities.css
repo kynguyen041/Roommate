@@ -187,3 +187,10 @@ footer .grid {
   color: #dc3545;
 }
 
+/* UserGrid */
+
+.user-grid .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
